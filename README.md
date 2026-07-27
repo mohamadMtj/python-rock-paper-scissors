@@ -1,5 +1,8 @@
 # python-rock-paper-scissors
 A simple Rock, Paper, Scissors game built with Python to practice conditionals, loops, and randomization.
+## 📚 About This Project
+
+This project is part of my Python learning journey. It was built to practice core Python concepts through hands-on exercises and small real-world projects.
 # ✊📄✂️ Rock Paper Scissors
 
 A simple command-line implementation of the classic **Rock, Paper, Scissors** game built with Python.
